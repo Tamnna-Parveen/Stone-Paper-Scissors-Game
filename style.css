@@ -1,0 +1,123 @@
+body {
+  font-family: "Baloo 2", sans-serif;
+  text-align: center;
+  background: linear-gradient(180deg, #38d1f1 0%, #32c5e6 100%);
+  color: #073B4C;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  margin: 10px 0 20px;
+  font-weight: 800;
+  color: #ff3b7a;
+  text-shadow: 3px 3px 0 rgba(0,0,0,0.2);
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+#instructions {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #fff;
+  background: rgba(0,0,0,0.3);
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.choices {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.choices button {
+  font-size: 2rem;
+  padding: 20px 30px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(145deg, #ff9f0a, #ff3b7a);
+  box-shadow: 0 8px 0 rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.choices button:hover {
+  transform: scale(1.15) rotate(-3deg);
+  box-shadow: 0 12px 0 rgba(0,0,0,0.4);
+}
+
+.choices button:active {
+  transform: scale(1) translateY(4px);
+  box-shadow: 0 4px 0 rgba(0,0,0,0.3);
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #fff;
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+  border-radius: 16px;
+  min-width: 300px;
+  animation: fadeIn 0.5s ease;
+  white-space: pre-line;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.scoreboard {
+  margin-top: 25px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.scoreboard p {
+  background: #fff;
+  color: #073B4C;
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 0 rgba(0,0,0,0.2);
+}
+
+#playAgainBtn {
+  display: none; /* hidden until game ends */
+  margin-top: 30px;
+  padding: 15px 30px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background: linear-gradient(145deg, #34c759, #28a745);
+  color: #fff;
+  box-shadow: 0 8px 0 rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#playAgainBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 0 rgba(0,0,0,0.4);
+}
